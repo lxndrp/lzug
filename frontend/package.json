@@ -66,7 +66,7 @@
     "@taiga-ui/icons": "^5.34.1",
     "@taiga-ui/kit": "^5.34.1",
     "@taiga-ui/layout": "^5.34.1",
-    "lucide": "^1.80.0",
+    "lucide": "^1.86.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.9.1",
     "zone.js": "^0.16.3"
@@ -78,7 +78,7 @@
     "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
     "@hey-api/openapi-ts": "0.99.0",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@resvg/resvg-js": "2.6.2",
     "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.74.0",
